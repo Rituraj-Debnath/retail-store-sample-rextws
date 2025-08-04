@@ -1,0 +1,30 @@
+################
+
+Some important commands that we might need 
+=============================================
+
+
+1.    kubectl -n argocd get secret argocd-initial-admin-secret -o jsonpath="{.data.password}" | base64 -d  
+
+---- Its the command to get the argocd server password directly without finding the secrect in argocd namespace and then decode it.
+
+
+2. helm create chart 
+
+so it will create this following directory structure like this : 
+
+    
+
+ ui-service/chart/
+├── Chart.yaml
+├── values.yaml
+├── charts/
+├── templates/
+│   ├── deployment.yaml
+│   ├── service.yaml
+│   ├── ingress.yaml
+│   ├── _helpers.tpl
+│   └── ...
+
+
+
